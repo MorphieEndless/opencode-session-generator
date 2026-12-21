@@ -1,6 +1,6 @@
 # OpenCode Session Header Generator ⚡
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 批量生成符合 **OpenCode Go / Zen** 网关验证规范的 `x-opencode-session` 标头值。包含开箱即用的轻量 Web 页面与命令行工具。
 
